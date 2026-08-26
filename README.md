@@ -361,8 +361,8 @@ batch contract, so regional or team-specific structured-export folders can be
 verified together without flattening the source tree.
 
 The current roadmap treats batch verification and reviewer handoff as shipped
-foundations; the next safe focus is broader approved-source coverage while
-durable queue storage remains decision-gated.
+foundations; the next safe focus is broader approved-source format coverage
+while durable API and queue storage remain decision-gated.
 
 Recursive approved-source discovery is now release-gated for nested DOCX policy
 exports, matching the existing direct DOCX verification path.
