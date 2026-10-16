@@ -41,6 +41,9 @@ Newline-delimited JSON (`.jsonl` and `.ndjson`) is normalized record by record,
 and Textile (`.textile`) exports retain a clean filename fallback title in
 evidence reports.
 
+Regression coverage now keeps Arabic question marks and Indic danda punctuation
+as sentence boundaries too, so multilingual answers remain separately reviewable.
+
 ## Directory Discovery
 
 Batch verification recursively discovers supported answer files and approved
